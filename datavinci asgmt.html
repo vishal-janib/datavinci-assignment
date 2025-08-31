@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js" integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y" crossorigin="anonymous"></script>
+    <style>
+        input[type="checkbox"] {
+            width: 20px;
+            height: 20px;
+            margin-right: 5px;
+        }
+
+        label {
+            font-size: 20px;
+            font-weight: 500;
+
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">Navbar</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+                <div class="navbar-nav">
+                    <a class="nav-link active" aria-current="page" href="#vegetableCont">Vegetables</a>
+                    <a class="nav-link" href="#friutsCont">Fruits</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <div class="containerEl">
+        <input id="selectAllId" type="checkbox" />
+        <label for="selectAllId">Select All</label>
+        <div class="contsinerEl2">
+            <div id="vegetableCont">
+                <input id="vegetableId" type="checkbox" />
+                <label for="vegetableId">Vegetables</label>
+                <ul>
+                    <li><input id="veg1" type="checkbox" />
+                        <label for="veg1">Carrot</label>
+                    </li>
+
+                    <li><input id="veg2" type="checkbox" />
+                        <label for="veg2">Broccoli</label>
+                    </li>
+                    <li><input id="veg3" type="checkbox" />
+                        <label id="veg3">Potato</label>
+                    </li>
+                </ul>
+            </div>
+            <div id="friutsCont">
+                <input id="fruitsId" type="checkbox" />
+                <label for="fruitsId">Fruits</label>
+                <ul>
+                    <li><input id="fruit1" type="checkbox" />
+                        <label id="fruit1">Apple</label>
+                    </li>
+                    <li><input id="fruit2" type="checkbox" />
+                        <label id="fruit2">Banana</label>
+                    </li>
+                    <li><input id="fruit3" type="checkbox" />
+                        <label id="fruit3">Orange</label>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
